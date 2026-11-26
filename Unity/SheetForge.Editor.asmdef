@@ -1,0 +1,26 @@
+{
+    "name": "SheetForge.Editor",
+    "rootNamespace": "SheetForge.EditorTools",
+    "references": [
+        "Unity.2D.Sprite.Editor"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": false,
+    "defineConstraints": [
+        "SHEETFORGE_2D_SPRITE"
+    ],
+    "versionDefines": [
+        {
+            "name": "com.unity.2d.sprite",
+            "expression": "",
+            "define": "SHEETFORGE_2D_SPRITE"
+        }
+    ],
+    "noEngineReferences": false
+}
